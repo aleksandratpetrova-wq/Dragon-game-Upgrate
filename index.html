@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Maze</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Dragon Maze</h1>
+    <p>Help the dragon reach the fishes while avoiding the trees.</p>
+    <section class="game-panel">
+      <div id="level-info" class="level-info"></div>
+      <div id="board" class="board"></div>
+      <div class="controls">
+        <button id="up">↑ Up</button>
+        <div class="left-right">
+          <button id="left">← Left</button>
+          <button id="down">↓ Down</button>
+          <button id="right">→ Right</button>
+        </div>
+      </div>
+      <div class="game-actions">
+        <button id="restart">Restart Level</button>
+        <button id="next">Next Level</button>
+      </div>
+      <div id="message" class="message"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
